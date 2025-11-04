@@ -1,0 +1,3 @@
+/home/lb/linux/opencv_project/ImageShow/CMakeFiles/edit_cache.dir
+/home/lb/linux/opencv_project/ImageShow/CMakeFiles/rebuild_cache.dir
+/home/lb/linux/opencv_project/ImageShow/CMakeFiles/ImageShow.dir
